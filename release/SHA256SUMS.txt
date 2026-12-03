@@ -1,0 +1,15 @@
+5f753e87d2a374c850436d4da44163349763ccd6f512ac170f9bef216dc3a71b *./assets/Ayodele_Idowu_Resume.pdf
+c9eefd9c365d5ca9412ef44ed83d862e3a0bc1371df2c95d1eaf15968ce7130a *./assets/ayodele-idowu.jpg
+2239cea544338b4de9b0344f8ce6b2aed761afe2173d40edd6a7cf49fb9308f7 *./assets/fonts/BigShouldersDisplay-700-latin-ext.woff2
+698f9960927e7b5a0c38e5bf388cd0a6e42d855062fe70366cf5057664e39401 *./assets/fonts/BigShouldersDisplay-700-latin.woff2
+2239cea544338b4de9b0344f8ce6b2aed761afe2173d40edd6a7cf49fb9308f7 *./assets/fonts/BigShouldersDisplay-800-latin-ext.woff2
+698f9960927e7b5a0c38e5bf388cd0a6e42d855062fe70366cf5057664e39401 *./assets/fonts/BigShouldersDisplay-800-latin.woff2
+2239cea544338b4de9b0344f8ce6b2aed761afe2173d40edd6a7cf49fb9308f7 *./assets/fonts/BigShouldersDisplay-900-latin-ext.woff2
+698f9960927e7b5a0c38e5bf388cd0a6e42d855062fe70366cf5057664e39401 *./assets/fonts/BigShouldersDisplay-900-latin.woff2
+c53f18ecf4be5e1cd6966ad62e3d4bdfbc267cf8f8501b62e6d1c8ffb5382923 *./assets/fonts/FamiljenGrotesk-400-latin-ext.woff2
+414d5dfe5f3d02a327f99ad9121bd77ae931b5b754565578fb0ce4fede2de268 *./assets/fonts/FamiljenGrotesk-400-latin.woff2
+c53f18ecf4be5e1cd6966ad62e3d4bdfbc267cf8f8501b62e6d1c8ffb5382923 *./assets/fonts/FamiljenGrotesk-500-latin-ext.woff2
+414d5dfe5f3d02a327f99ad9121bd77ae931b5b754565578fb0ce4fede2de268 *./assets/fonts/FamiljenGrotesk-500-latin.woff2
+c53f18ecf4be5e1cd6966ad62e3d4bdfbc267cf8f8501b62e6d1c8ffb5382923 *./assets/fonts/FamiljenGrotesk-600-latin-ext.woff2
+414d5dfe5f3d02a327f99ad9121bd77ae931b5b754565578fb0ce4fede2de268 *./assets/fonts/FamiljenGrotesk-600-latin.woff2
+d1403e1dc52f630368d0b112f19606df4c7585fd47af7154720622b121cf4a4b *./index.html

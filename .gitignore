@@ -1,0 +1,10 @@
+node_modules/
+temporary screenshots/
+*.zip
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+
+# Private originals / third-party reference (kept local only)
+brand_asset/
+www.leandropuca.it_.png

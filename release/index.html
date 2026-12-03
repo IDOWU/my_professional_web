@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayodele Idowu · Software Engineer & Solutions Architect</title>
+<meta name="description" content="Ayodele Idowu: Software Engineer and Solutions Architect. AWS Certified Solutions Architect – Associate, building cloud and AI infrastructure on AWS.">
+<meta name="theme-color" content="#09090A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23D4FF3F'/%3E%3Cpath d='M5 24h8l3-4H8z M11 17h8l3-4h-8z M17 10h8l3-4h-8z' fill='%2309090A'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/BigShouldersDisplay-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/FamiljenGrotesk-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Self-hosted fonts (locked: no external requests) */
+/* latin-ext */
+@font-face {
+  font-family: 'Big Shoulders Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/BigShouldersDisplay-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Big Shoulders Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/BigShouldersDisplay-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Big Shoulders Display';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(assets/fonts/BigShouldersDisplay-800-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Big Shoulders Display';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(assets/fonts/BigShouldersDisplay-800-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Big Shoulders Display';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(assets/fonts/BigShouldersDisplay-900-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Big Shoulders Display';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(assets/fonts/BigShouldersDisplay-900-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Familjen Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/FamiljenGrotesk-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Familjen Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/FamiljenGrotesk-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Familjen Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/FamiljenGrotesk-500-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Familjen Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/FamiljenGrotesk-500-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Familjen Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/FamiljenGrotesk-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Familjen Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/fonts/FamiljenGrotesk-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+  :root {
+    --bg: #09090A;
+    --panel: #141416;
+    --bone: #ECEAE4;
+    --smoke: #ECEAE4;
+    --dim: #3A3A3F;
+    --acid: #D4FF3F;
+    --d: "Big Shoulders Display", Impact, "Arial Narrow", sans-serif;
+    --b: "Familjen Grotesk", system-ui, sans-serif;
+    --pad: clamp(20px, 3.334vw, 48px);
+    --ease: cubic-bezier(.16, 1, .3, 1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--bg); color: var(--bone); -webkit-font-smoothing: antialiased; }
+  body { font-family: var(--b); font-size: 17px; line-height: 1.5; overflow-x: hidden; background: var(--bg); }
+  ::selection { background: #2C2C31; color: var(--acid); }
+  img, svg, canvas { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
+
+  .display { font-family: var(--d); font-weight: 900; text-transform: uppercase; line-height: .86; letter-spacing: -0.005em; }
+  .acid { color: var(--acid); }
+  .wrap { padding-left: var(--pad); padding-right: var(--pad); }
+
+  /* Section label: ■ 01 About */
+  .label { display: flex; align-items: center; gap: 14px; margin-bottom: clamp(36px, 5vw, 64px); }
+  .label::before { content: ""; width: 9px; height: 9px; background: var(--acid); }
+  .label b { font-family: var(--d); font-weight: 800; font-size: 30px; line-height: 1; letter-spacing: .01em; }
+  .label span { color: var(--smoke); font-size: 17px; }
+
+  .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill {
+    display: inline-block; background: #1B1B1E; color: var(--bone); border-radius: 999px;
+    padding: 9px 17px; font-size: 16px; font-weight: 500; line-height: 1.2;
+    transition: background-color .3s var(--ease), color .3s var(--ease);
+  }
+  .pill:hover { box-shadow: inset 0 0 0 1.5px var(--acid); color: var(--acid); }
+  .pill.sm { font-size: 15px; padding: 8px 15px; background: #222226; }
+
+  /* ---------------- NAV ---------------- */
+  .nav {
+    position: fixed; inset: 0 0 auto 0; z-index: 50; display: flex; justify-content: space-between; align-items: center;
+    padding: 24px var(--pad); transition: transform .5s var(--ease), background-color .3s;
+  }
+  .nav.scrolled { background: rgba(9, 9, 10, .82); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding-top: 16px; padding-bottom: 16px; }
+  .nav.hide { transform: translateY(-100%); }
+  .wordmark { display: flex; align-items: center; gap: 12px; font-family: var(--d); font-weight: 800; font-size: 29px; line-height: 1; text-transform: uppercase; letter-spacing: .005em; }
+  .wordmark svg { width: 30px; height: 24px; flex: none; }
+  .wordmark:hover .s3 { transform: translate(2px, -2px); }
+  .wordmark .s3 { transition: transform .4s var(--ease); }
+  .nav-right { display: flex; align-items: center; gap: 40px; }
+  .status {
+    display: inline-flex; align-items: center; gap: 9px; padding: 7px 14px; border: 1.5px solid #2C2C31;
+    border-radius: 999px; font-size: 15px; color: #B9B9BE; white-space: nowrap;
+  }
+  .status i { width: 8px; height: 8px; border-radius: 50%; background: var(--acid); position: relative; }
+  .status i::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--acid); animation: ping 2.2s var(--ease) infinite; }
+  @keyframes ping { 0% { transform: scale(1); opacity: .7; } 80%, 100% { transform: scale(2.6); opacity: 0; } }
+  @media (max-width: 1080px) { .status { display: none; } }
+  .nav ul { list-style: none; display: flex; gap: 40px; }
+  .nav ul a { font-size: 18px; font-weight: 500; position: relative; }
+  .nav ul a::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; background: var(--acid);
+    transform: scaleX(0); transform-origin: right; transition: transform .45s var(--ease);
+  }
+  .nav ul a:hover::after { transform: scaleX(1); transform-origin: left; }
+  @media (max-width: 700px) { .nav ul { gap: 18px; } .nav ul a { font-size: 15px; } .nav ul li.opt { display: none; } .wordmark { font-size: 22px; } }
+
+  /* ---------------- HERO ---------------- */
+  .hero { position: relative; height: clamp(680px, 100vh, 1000px); overflow: hidden; }
+  .hero-photo {
+    position: absolute; right: 0; top: 0; height: 100%; width: min(66%, 900px);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 34%), linear-gradient(to top, transparent 4%, #000 38%);
+    -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent 0%, #000 34%), linear-gradient(to top, transparent 4%, #000 38%);
+    mask-composite: intersect;
+  }
+  .hero-photo img {
+    width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%;
+    filter: grayscale(1) contrast(1.25) brightness(.82);
+    transform: scale(1.06); animation: settle 2.2s var(--ease) forwards;
+  }
+  @keyframes settle { to { transform: scale(1); } }
+  .hero-dots { position: absolute; left: var(--pad); top: 58px; width: min(62vw, 760px); z-index: 2; pointer-events: none; }
+  .hero-bottom {
+    position: absolute; left: 0; right: 0; bottom: clamp(60px, 9vh, 110px); z-index: 3;
+    display: grid; grid-template-columns: 1fr; gap: 20px; align-items: end;
+  }
+  .hero-tag { font-size: clamp(28px, 2.6vw, 36px); }
+  .hero-copy { color: #A9A9AE; font-size: 17.5px; line-height: 1.72; }
+  .scroll-cue { display: none; }
+  @media (min-width: 900px) {
+    .hero-bottom { grid-template-columns: 1.05fr 1fr 1fr auto; gap: 32px; }
+    .scroll-cue { display: flex; align-items: center; height: 54px; padding-left: 12px; border-left: 1.5px solid var(--acid); color: #B9B9BE; font-size: 17.5px; }
+  }
+  @media (max-width: 899px) {
+    .hero { height: auto; min-height: 760px; padding-bottom: 48px; display: flex; flex-direction: column; justify-content: flex-end; }
+    .hero-photo { width: 100%; height: 72%; -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 45%); mask-image: linear-gradient(to top, transparent 0%, #000 45%); }
+    .hero-dots { width: calc(100% - 2 * var(--pad)); top: 86px; }
+    .hero-bottom { position: relative; bottom: auto; padding-top: 340px; }
+  }
+
+  /* ---------------- 01 ABOUT ---------------- */
+  section { position: relative; }
+  .about { padding-top: clamp(120px, 15vw, 210px); }
+  .statement { font-size: clamp(30px, 3.66vw, 44px); line-height: 1.2; letter-spacing: -0.01em; max-width: 1060px; font-weight: 400; }
+  .statement .w { color: var(--bone); }
+  .statement .w.lit { color: var(--bone); }
+  .about-grid { margin-top: clamp(70px, 9vw, 118px); display: grid; gap: 40px; }
+  .portrait { background: #DCDCDC; aspect-ratio: 362 / 452; max-width: 362px; overflow: hidden; }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%; filter: grayscale(1) contrast(1.55) brightness(1.08); mix-blend-mode: multiply; }
+  .about-cols { display: grid; gap: 28px; }
+  .about-cols p { font-size: 18px; line-height: 1.67; }
+  .about-cols p.muted { color: var(--smoke); }
+  .about-cols .pills { grid-column: 1 / -1; margin-top: 16px; }
+  @media (min-width: 900px) {
+    .about-grid { grid-template-columns: 362px 1fr; gap: 128px; }
+    .about-cols { grid-template-columns: 1fr 1fr; gap: 32px; }
+  }
+  .stats { margin-top: 48px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 24px; }
+  @media (min-width: 900px) { .stats { grid-template-columns: 1fr 1fr 1.8fr .9fr; column-gap: 48px; } }
+  .stat .n { font-family: var(--d); font-weight: 900; font-size: clamp(72px, 9.3vw, 112px); line-height: .9; letter-spacing: -0.01em; display: flex; align-items: flex-start; white-space: nowrap; }
+  .stat .n sup { color: var(--acid); font-size: .42em; line-height: 1; margin-left: 4px; margin-top: .05em; }
+  .stat p { color: var(--smoke); margin-top: 22px; font-size: 18px; line-height: 1.55; max-width: 190px; }
+
+  /* ---------------- 02 WORK (pinned horizontal) ---------------- */
+  .work { padding-top: clamp(140px, 18vw, 240px); overflow-x: clip; }
+  .work-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+  .work-head h2 { font-size: clamp(64px, 9.6vw, 140px); line-height: .84; }
+  .counter { font-family: var(--d); font-weight: 800; font-size: 40px; line-height: 1; white-space: nowrap; color: var(--smoke); }
+  .counter b { color: var(--acid); font-weight: 800; }
+  .work-pin { position: relative; }
+  .work-sticky { padding-top: 120px; }
+  .track { display: flex; gap: 25px; padding: 0 var(--pad); will-change: transform; }
+  .card {
+    flex: 0 0 auto; width: min(442px, 82vw); height: 640px; background: var(--panel);
+    padding: 40px; display: flex; flex-direction: column; position: relative; overflow: hidden;
+    transition: background-color .4s var(--ease);
+  }
+  .card:hover { background: #18181B; }
+  .card-top { display: flex; justify-content: space-between; color: var(--smoke); font-size: 18px; }
+  .card .big {
+    font-family: var(--d); font-weight: 700; font-size: 200px; line-height: .8; margin-top: 52px;
+    color: transparent; -webkit-text-stroke: 1.2px var(--bone); transition: -webkit-text-stroke-color .4s, transform .6s var(--ease);
+  }
+  .card:hover .big { -webkit-text-stroke-color: var(--acid); transform: translateY(-8px); }
+  .card-body { margin-top: auto; }
+  .card .kind { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--acid); margin-bottom: 12px; }
+  .card h3 { font-family: var(--d); font-weight: 900; font-size: 60px; line-height: .9; text-transform: uppercase; }
+  .card .sub { font-size: 23px; line-height: 1.35; margin-top: 18px; color: #DAD8D2; }
+  .card .pills { margin-top: 38px; }
+  .card .pill { background: #232327; font-size: 15px; padding: 9px 15px; }
+  @media (max-width: 899px) {
+    .work-sticky { padding-top: 64px; }
+    .track { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .track::-webkit-scrollbar { display: none; }
+    .card { scroll-snap-align: start; height: 560px; padding: 28px; }
+    .card .big { font-size: 150px; }
+    .card h3 { font-size: 48px; }
+  }
+
+  /* ---------------- 03 STACK ---------------- */
+  .stack { padding-top: clamp(140px, 18vw, 240px); }
+  .stack-list { font-family: var(--d); font-weight: 900; text-transform: uppercase; font-size: clamp(64px, 11.6vw, 140px); line-height: .8; }
+  .stack-list .it { display: inline-flex; align-items: flex-start; margin-right: .06em; transition: color .3s; }
+  .stack-list .it:hover { color: var(--acid); }
+  .stack-list .it small {
+    font-family: var(--b); font-weight: 400; text-transform: none; font-size: 15px; line-height: 1;
+    color: var(--smoke); margin: .5em 0 0 .7em; white-space: nowrap; letter-spacing: 0;
+  }
+  .stack-list .sl { display: inline-block; color: var(--acid); font-weight: 700; transform: skewX(-14deg); margin: 0 .25em 0 .1em; }
+  .stack-note { margin-top: 56px; color: var(--smoke); font-size: 19px; line-height: 1.7; max-width: 520px; }
+
+  /* ---------------- 04 PROCESS ---------------- */
+  .process { padding-top: clamp(140px, 16vw, 200px); }
+  .steps { display: grid; gap: 25px; }
+  @media (min-width: 900px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+  .step { background: var(--panel); padding: 40px; min-height: 628px; display: flex; flex-direction: column; transition: transform .6s var(--ease); }
+  .step:hover { transform: translateY(-6px); }
+  .step .num { font-family: var(--d); font-weight: 900; color: var(--acid); font-size: 120px; line-height: .8; }
+  .step h3 { font-family: var(--d); font-weight: 900; text-transform: uppercase; font-size: 58px; line-height: .9; margin-top: auto; }
+  .step p { color: var(--smoke); margin-top: 22px; font-size: 17.5px; line-height: 1.62; }
+  .step .tagline { margin-top: 36px; font-size: 15px; font-weight: 500; }
+  @media (min-width: 900px) {
+    .step:nth-child(1) h3 { margin-top: auto; }
+    .step:nth-child(1) .tagline-spacer, .step:nth-child(2) .tagline-spacer { display: none; }
+  }
+  @media (max-width: 899px) { .step { min-height: 480px; } }
+
+  .manifesto { margin-top: clamp(80px, 10vw, 112px); display: grid; gap: 40px; align-items: end; }
+  @media (min-width: 900px) { .manifesto { grid-template-columns: 1.85fr 1fr; gap: 56px; } }
+  .manifesto h2 { font-size: clamp(54px, 6.6vw, 80px); line-height: .92; }
+  .manifesto p { color: var(--smoke); font-size: 19px; line-height: 1.7; padding-bottom: 8px; }
+
+  /* ---------------- 05 IMPACT ---------------- */
+  .impact { padding-top: clamp(140px, 16vw, 180px); }
+  .roles { display: grid; gap: 56px 32px; }
+  @media (min-width: 700px) { .roles { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1000px) { .roles { grid-template-columns: repeat(3, 1fr); } }
+  .role .when { font-family: var(--d); font-weight: 800; color: var(--acid); font-size: 42px; line-height: 1; text-transform: uppercase; }
+  .role h3 { font-size: 25px; font-weight: 500; line-height: 1.3; margin-top: 24px; }
+  .role .org { color: #A9A9AE; font-size: 19px; font-weight: 500; margin-top: 4px; }
+  .role p { color: var(--smoke); font-size: 16.5px; line-height: 1.7; margin-top: 14px; max-width: 360px; }
+
+  /* ---------------- 06 VOICES ---------------- */
+  .voices { padding-top: clamp(140px, 16vw, 180px); }
+  .quote-mark { font-family: var(--d); font-weight: 900; color: var(--acid); font-size: 64px; line-height: .6; height: 30px; }
+  .slides { display: grid; margin-top: 36px; }
+  .slide { grid-area: 1 / 1; opacity: 0; transform: translateY(12px); transition: opacity .7s var(--ease), transform .7s var(--ease); pointer-events: none; }
+  .slide.on { opacity: 1; transform: none; pointer-events: auto; }
+  .slide blockquote { font-size: clamp(28px, 3vw, 37px); line-height: 1.24; letter-spacing: -0.01em; max-width: 640px; }
+  .slide blockquote .ph { color: var(--smoke); }
+  .slide cite { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 44px; font-style: normal; font-size: 19px; }
+  .slide cite b { font-weight: 600; }
+  .slide cite span { color: var(--smoke); }
+  .slider-ctl { display: flex; align-items: center; gap: 12px; margin-top: 64px; }
+  .bar { width: 60px; height: 3px; background: var(--dim); position: relative; overflow: hidden; }
+  .bar i { position: absolute; inset: 0; background: var(--acid); transform: scaleX(0); transform-origin: left; }
+  .bar.on i { animation: fill 6s linear forwards; }
+  .paused .bar.on i { animation-play-state: paused; }
+  @keyframes fill { to { transform: scaleX(1); } }
+  .pause {
+    display: inline-flex; align-items: center; gap: 10px; margin-left: 24px; padding: 7px 16px;
+    border: 1.5px solid #2C2C31; border-radius: 999px; font-size: 15px; color: #B9B9BE; transition: border-color .3s;
+  }
+  .pause:hover { border-color: var(--acid); }
+  .pause svg { width: 10px; height: 12px; color: var(--acid); }
+
+  /* ---------------- MARQUEE ---------------- */
+  .marquee { margin-top: clamp(120px, 14vw, 170px); position: relative; overflow: hidden; }
+  .mq-track { display: flex; width: max-content; animation: mq 38s linear infinite; }
+  .marquee.paused .mq-track { animation-play-state: paused; }
+  @keyframes mq { to { transform: translateX(-50%); } }
+  .mq-item {
+    font-family: var(--d); font-weight: 900; text-transform: uppercase; font-size: clamp(64px, 7.6vw, 92px); line-height: 1;
+    padding: 0 32px; white-space: nowrap; color: transparent; -webkit-text-stroke: 1.2px var(--bone); transition: color .35s, -webkit-text-stroke-color .35s;
+  }
+  .mq-item.on { color: var(--acid); -webkit-text-stroke-color: var(--acid); }
+  .marquee .pause { position: absolute; right: var(--pad); top: 50%; transform: translateY(-50%); background: var(--bg); margin: 0; }
+
+  /* ---------------- 07 CONTACT ---------------- */
+  .contact { padding-top: clamp(140px, 16vw, 190px); padding-bottom: 48px; }
+  .contact h2 { font-size: clamp(76px, 13.4vw, 200px); line-height: .8; }
+  .contact-row { margin-top: clamp(60px, 7vw, 84px); display: grid; gap: 40px; align-items: center; }
+  @media (min-width: 900px) { .contact-row { grid-template-columns: 1fr 1.1fr auto; gap: 40px; } }
+  .contact-row p { color: var(--smoke); font-size: 19px; line-height: 1.7; max-width: 450px; }
+  .email {
+    font-size: clamp(18px, 2.1vw, 27px); font-weight: 400; justify-self: start; padding-bottom: 6px;
+    background: linear-gradient(var(--acid), var(--acid)) left bottom / 100% 3px no-repeat;
+    transition: color .3s; overflow-wrap: anywhere; min-width: 0;
+  }
+  .email:hover { color: var(--acid); }
+  .resume-btn {
+    width: 176px; height: 176px; border-radius: 50%; background: transparent; border: 2px solid var(--acid); color: var(--bone);
+    display: grid; place-items: center; text-align: center; font-size: 19px; font-weight: 500; line-height: 1.25;
+    transition: transform .6s var(--ease); justify-self: start;
+  }
+  .resume-btn:hover { transform: scale(1.08) rotate(-6deg); color: var(--acid); }
+  .resume-btn:active { transform: scale(.96); }
+  .socials { display: flex; gap: 36px; margin-top: 64px; }
+  .socials a { color: #A9A9AE; font-size: 19px; transition: color .3s; }
+  .socials a:hover { color: var(--acid); }
+  footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 120px; color: #A9A9AE; font-size: 16.5px; }
+  footer a:hover { color: var(--acid); }
+
+  /* ---------------- Phone fixes ---------------- */
+  @media (max-width: 899px) {
+    .stats > * { min-width: 0; }
+    .stats .stat.wide { grid-column: 1 / -1; order: 3; }
+    .stats .stat:last-child { order: 4; }
+    .stat p { max-width: none; }
+    .work-head { flex-wrap: wrap; }
+    .stack-list { font-size: clamp(44px, 13vw, 64px); }
+    .stack-list .it small { font-size: 12px; margin-left: .45em; }
+    .hero-photo { top: 230px; height: 540px; }
+    .hero-bottom { padding-top: 560px; }
+  }
+
+  /* ---------------- Reveal (progressive enhancement) ---------------- */
+  .js .rv { transition: opacity 1s var(--ease), transform 1s var(--ease); }
+  .js .rv.pending { opacity: 0; transform: translateY(40px); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .js .rv.pending { opacity: 1; transform: none; }
+    .statement .w { color: var(--bone); }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <a class="wordmark" href="#top" aria-label="Ayodele Idowu, home">
+    <svg viewBox="0 0 30 24" aria-hidden="true">
+      <path d="M2 22h8l3-4H5z" fill="#ECEAE4"/>
+      <path d="M9 15h8l3-4h-8z" fill="#ECEAE4"/>
+      <path class="s3" d="M16 8h8l3-4h-8z" fill="#D4FF3F"/>
+    </svg>
+    Ayodele Idowu
+  </a>
+  <div class="nav-right">
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li class="opt"><a href="#about">About</a></li>
+        <li class="opt"><a href="assets/Ayodele_Idowu_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <span class="status"><i aria-hidden="true"></i>Available for work</span>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" aria-label="Introduction">
+  <div class="hero-photo"><img src="assets/ayodele-idowu.jpg" alt="Ayodele Idowu in a navy suit, smiling" width="1024" height="1536" fetchpriority="high"></div>
+  <canvas class="hero-dots" id="dots" aria-hidden="true"></canvas>
+  <h1 class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ayodele Idowu</h1>
+
+  <div class="hero-bottom wrap">
+    <p class="hero-tag display">An engineer who <span class="acid">architects</span><br>what he builds</p>
+    <p class="hero-copy">Software engineer and solutions architect. Building reliable cloud systems, one automated step at a time.</p>
+    <p class="hero-copy">Based in Cambridge, ON.<br>AWS Certified Solutions Architect – Associate.</p>
+    <a class="scroll-cue" href="#about">Scroll</a>
+  </div>
+</section>
+
+<!-- ================= 01 ABOUT ================= -->
+<section class="about wrap" id="about">
+  <div class="label"><b>01</b><span>// about</span></div>
+  <p class="statement" id="statement">I spent five years automating marketing systems and reading the numbers behind them. Now I design, build and automate the cloud and AI infrastructure those systems run on.</p>
+
+  <div class="about-grid">
+    <div class="portrait rv"><img src="assets/ayodele-idowu.jpg" alt="Black and white portrait of Ayodele Idowu" loading="lazy" width="1024" height="1536"></div>
+    <div>
+      <div class="about-cols rv">
+        <p>5+ years automating workflows and analysing performance data at MOVATI Athletic, Connect Marketing Services and Insight Communications. Lifecycle journeys in HubSpot, GA4 reporting, A/B tests and KPI dashboards that turned metrics into decisions.</p>
+        <p class="muted">That background is my edge. I'm an AWS Certified Solutions Architect – Associate with a Bachelor of Statistics, and I use AI tools like Claude every day to automate repetitive work. My mission: cloud infrastructure that is secure, reliable and cost-aware, so teams ship faster with fewer surprises.</p>
+        <div class="pills">
+          <span class="pill">Cloud Architecture</span><span class="pill">Automation</span><span class="pill">Reliability</span>
+          <span class="pill">Data-Driven</span><span class="pill">Communication</span><span class="pill">Always Learning</span>
+          <span class="pill">AI Infrastructure</span><span class="pill">Serverless</span><span class="pill">Infrastructure as Code</span><span class="pill">Cost Optimization</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat rv"><div class="n">5<sup>+</sup></div><p>Years automating workflows</p></div>
+    <div class="stat rv"><div class="n">11</div><p>AWS services in my toolkit</p></div>
+    <div class="stat wide rv"><div class="n">40–56%</div><p>Email engagement lift through segmentation and testing</p></div>
+    <div class="stat rv"><div class="n">1</div><p>AWS Solutions Architect certification</p></div>
+  </div>
+</section>
+
+<!-- ================= 02 WORK ================= -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="label"><b>02</b><span>~/projects</span></div>
+    <div class="work-head">
+      <h2 class="display rv">Systems that<br>run themselves</h2>
+      <div class="counter" aria-live="polite"><b id="cur">01</b> / <span id="tot">04</span></div>
+    </div>
+  </div>
+
+  <div class="work-pin" id="workPin">
+    <div class="work-sticky" id="workSticky">
+      <div class="track" id="track">
+        <article class="card">
+          <div class="card-top"><span>Hosting · DNS · HTTPS</span><span>01 / 04</span></div>
+          <div class="big" aria-hidden="true">01</div>
+          <div class="card-body">
+            <div class="kind">Personal project</div>
+            <h3>This website</h3>
+            <p class="sub">Hosted on S3 + CloudFront with HTTPS via ACM, deployed by GitHub Actions.</p>
+            <div class="pills"><span class="pill">S3</span><span class="pill">CloudFront</span><span class="pill">Route 53</span><span class="pill">ACM</span><span class="pill">GitHub Actions</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top"><span>Serverless · IaC</span><span>02 / 04</span></div>
+          <div class="big" aria-hidden="true">02</div>
+          <div class="card-body">
+            <div class="kind">Personal project</div>
+            <h3>Visitor API</h3>
+            <p class="sub">A pay-per-request counter and contact API, all in Terraform.</p>
+            <div class="pills"><span class="pill">API Gateway</span><span class="pill">Lambda</span><span class="pill">DynamoDB</span><span class="pill">Terraform</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top"><span>Automation · Data</span><span>03 / 04</span></div>
+          <div class="big" aria-hidden="true">03</div>
+          <div class="card-body">
+            <div class="kind">Lab</div>
+            <h3>Data pipeline</h3>
+            <p class="sub">Scheduled campaign metrics into S3, with alerts on anomalies.</p>
+            <div class="pills"><span class="pill">EventBridge</span><span class="pill">Lambda</span><span class="pill">S3</span><span class="pill">CloudWatch</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-top"><span>AI infrastructure</span><span>04 / 04</span></div>
+          <div class="big" aria-hidden="true">04</div>
+          <div class="card-body">
+            <div class="kind">Lab</div>
+            <h3>RAG on Bedrock</h3>
+            <p class="sub">Question answering over private documents with retrieval.</p>
+            <div class="pills"><span class="pill">Bedrock</span><span class="pill">Knowledge Bases</span><span class="pill">S3</span><span class="pill">Lambda</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 STACK ================= -->
+<section class="stack wrap" id="stack">
+  <div class="label"><b>03</b><span>$ skills — the AWS stack I build on</span></div>
+  <p class="stack-list rv">
+    <span class="it">EC2<small>compute ↗</small></span><span class="sl">/</span>
+    <span class="it">Lambda<small>serverless ↗</small></span><span class="sl">/</span>
+    <span class="it">S3<small>storage ↗</small></span><span class="sl">/</span>
+    <span class="it">VPC<small>network ↗</small></span><span class="sl">/</span>
+    <span class="it">Bedrock<small>ai ↗</small></span><span class="sl">/</span>
+    <span class="it">CloudWatch<small>observability ↗</small></span>
+  </p>
+  <p class="stack-note">Plus IAM, RDS, Route 53, Elastic Load Balancing, Auto Scaling and CloudFormation. Designed with the Well-Architected Framework in mind.</p>
+</section>
+
+<!-- ================= 04 PROCESS ================= -->
+<section class="process wrap" id="process">
+  <div class="label"><b>04</b><span>// how I think and build</span></div>
+  <div class="steps">
+    <article class="step rv">
+      <div class="num">01</div>
+      <h3>Architect</h3>
+      <p>Start from the requirement, not the service list. Availability targets, security boundaries, data flow and cost are agreed before anything is built. Every design is checked against the Well-Architected pillars.</p>
+      <div class="tagline">Well-Architected</div>
+    </article>
+    <article class="step rv">
+      <div class="num">02</div>
+      <h3>Automate</h3>
+      <p>Infrastructure lives in code and ships through a pipeline. If a task is done twice by hand, it gets a script. AI-assisted tooling speeds up the repetitive parts so the review time goes to the decisions that matter.</p>
+      <div class="tagline">IaC + CI/CD</div>
+    </article>
+    <article class="step rv">
+      <div class="num">03</div>
+      <h3>Observe</h3>
+      <p>A system isn't done until it's measured. Metrics, logs and alarms come with the first deploy. A statistics background means I read the numbers properly and tune the next release instead of only reporting on the last one.</p>
+      <div class="tagline">CloudWatch + Data</div>
+    </article>
+  </div>
+
+  <div class="manifesto">
+    <h2 class="display rv">Where most teams treat infrastructure as an afterthought, I design it in <span class="acid">from day one.</span></h2>
+    <p class="rv">AWS-certified, builds real things, communicates clearly, brings business sense. Five years explaining results to non-technical people means I can talk to the stakeholder and the engineer in the same meeting, and I'd like to help other career-changers make the same climb.</p>
+  </div>
+</section>
+
+<!-- ================= 05 IMPACT ================= -->
+<section class="impact wrap" id="experience">
+  <div class="label"><b>05</b><span>// experience</span></div>
+  <div class="roles">
+    <div class="role rv">
+      <div class="when">Now</div>
+      <h3>Software Engineer &amp; Solutions Architect</h3>
+      <div class="org">AWS · Cloud &amp; AI infrastructure</div>
+      <p>Designing and building on AWS: hosting, serverless APIs, infrastructure as code and AI workloads.</p>
+    </div>
+    <div class="role rv">
+      <div class="when">2024 — Now</div>
+      <h3>Email Marketing Specialist</h3>
+      <div class="org">MOVATI Athletic</div>
+      <p>Replaced manual sends with rule-based HubSpot lifecycle journeys. Raised email engagement from 40% to 56% and lifted click-through rate by 5% with rebuilt templates.</p>
+    </div>
+    <div class="role rv">
+      <div class="when">2022 — 2024</div>
+      <h3>Strategic &amp; Marketing Associate</h3>
+      <div class="org">Connect Marketing Services</div>
+      <p>Built audience segments and automated CRM workflows across client accounts, tracked against KPIs.</p>
+    </div>
+    <div class="role rv">
+      <div class="when">2020 — 2022</div>
+      <h3>Digital Account Planner</h3>
+      <div class="org">Insight Communications</div>
+      <p>Led digital planning across a portfolio of brands and reported performance to senior stakeholders.</p>
+    </div>
+    <div class="role rv">
+      <div class="when">Certified</div>
+      <h3>AWS Solutions Architect – Associate</h3>
+      <div class="org">Amazon Web Services</div>
+      <p>High availability, fault tolerance, security and cost optimization on AWS. <a href="#" style="color:var(--bone);text-decoration:underline;text-underline-offset:3px">Verify on Credly ↗</a></p>
+    </div>
+    <div class="role rv">
+      <div class="when">2014</div>
+      <h3>Bachelor of Statistics</h3>
+      <div class="org">Federal University of Technology</div>
+      <p>The foundation for reading data properly, from A/B tests to system metrics.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 VOICES ================= -->
+<!-- PLACEHOLDER: replace both quotes with real testimonials from colleagues or managers. -->
+<section class="voices wrap" id="voices">
+  <div class="label"><b>06</b><span>// what people I've worked with say</span></div>
+  <div class="quote-mark" aria-hidden="true">“</div>
+  <div class="slides" id="slides">
+    <figure class="slide on">
+      <blockquote><span class="ph">[Add a short testimonial here: something specific a manager or colleague has said about how you work, in their own words.]</span></blockquote>
+      <cite><b>[Name]</b><span>[Title, Company]</span></cite>
+    </figure>
+    <figure class="slide">
+      <blockquote><span class="ph">[Add a second testimonial here, ideally about a result you delivered or how you explain technical work to non-technical people.]</span></blockquote>
+      <cite><b>[Name]</b><span>[Title, Company]</span></cite>
+    </figure>
+  </div>
+  <div class="slider-ctl" id="sliderCtl">
+    <button class="bar on" aria-label="Show testimonial 1"><i></i></button>
+    <button class="bar" aria-label="Show testimonial 2"><i></i></button>
+    <button class="pause" id="qPause" aria-pressed="false"><svg viewBox="0 0 10 12" fill="currentColor" aria-hidden="true"><rect width="3" height="12"/><rect x="7" width="3" height="12"/></svg><span>Pause</span></button>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" id="marquee" aria-label="Tools I work with">
+  <div class="mq-track" id="mqTrack">
+    <span class="mq-item">Amazon Web Services</span><span class="mq-item">Terraform</span><span class="mq-item">Bedrock</span><span class="mq-item">GitHub Actions</span><span class="mq-item">CloudFormation</span><span class="mq-item">Claude</span><span class="mq-item">HubSpot</span><span class="mq-item">Google Analytics</span>
+  </div>
+  <button class="pause" id="mqPause" aria-pressed="false"><svg viewBox="0 0 10 12" fill="currentColor" aria-hidden="true"><rect width="3" height="12"/><rect x="7" width="3" height="12"/></svg><span>Pause</span></button>
+</div>
+
+<!-- ================= 07 CONTACT ================= -->
+<section class="contact wrap" id="contact">
+  <div class="label"><b>07</b><span>$ contact</span></div>
+  <h2 class="display rv">Let’s build<br>something<br><span class="acid">reliable</span></h2>
+  <div class="contact-row">
+    <p>Currently open to software engineering, solutions architecture and cloud roles, including teams building AI infrastructure. Based in Cambridge, ON, open to hybrid or remote across Canada.</p>
+    <a class="email" href="mailto:idowu.ayodele.adeleke@gmail.com">idowu.ayodele.adeleke@gmail.com</a>
+    <a class="resume-btn" href="assets/Ayodele_Idowu_Resume.pdf" download>Download<br>Resume</a>
+  </div>
+  <div class="socials">
+    <a href="#" rel="noopener">LinkedIn ↗</a>
+    <a href="#" rel="noopener">GitHub ↗</a>
+  </div>
+  <footer>
+    <span>Ayodele Idowu — Software Engineer &amp; Solutions Architect · Built on AWS S3 + CloudFront · <a href="#" style="text-decoration:underline;text-underline-offset:3px">View the repo ↗</a></span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</section>
+</main>
+
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doc = document.documentElement;
+
+  /* ---------- Dot-matrix name ---------- */
+  var cv = document.getElementById('dots');
+  function drawDots() {
+    var w = cv.clientWidth; if (!w) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var fs = w * 0.255;                // font size relative to canvas width
+    var lh = fs * 0.86;
+    var h = Math.ceil(lh * 2 + fs * 0.1);
+    cv.style.height = h + 'px';
+    cv.width = w * dpr; cv.height = h * dpr;
+    var off = document.createElement('canvas'); off.width = w; off.height = h;
+    var o = off.getContext('2d');
+    o.fillStyle = '#fff'; o.textBaseline = 'top';
+    o.font = '900 ' + fs + 'px "Big Shoulders Display", Impact, sans-serif';
+    o.fillText('AYODELE', 0, fs * 0.02);
+    o.fillText('IDOWU', 0, fs * 0.02 + lh);
+    var data = o.getImageData(0, 0, w, h).data;
+    var step = Math.max(6, Math.round(w / 84));
+    var r = step * 0.27;
+    var pts = [];
+    for (var y = step / 2; y < h; y += step) for (var x = step / 2; x < w; x += step) {
+      if (data[((y | 0) * w + (x | 0)) * 4 + 3] > 120) pts.push([x, y, Math.random()]);
+    }
+    var c = cv.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var t0 = performance.now();
+    function frame(t) {
+      var p = reduce ? 1 : Math.min(1, (t - t0) / 1400);
+      c.clearRect(0, 0, w, h);
+      c.fillStyle = '#ECEAE4';
+      for (var i = 0; i < pts.length; i++) {
+        var q = pts[i]; var a = Math.max(0, Math.min(1, (p - q[2] * 0.6) / 0.4));
+        if (!a) continue;
+        c.globalAlpha = a; c.beginPath(); c.arc(q[0], q[1], r * (0.6 + 0.4 * a), 0, 6.283); c.fill();
+      }
+      c.globalAlpha = 1;
+      if (p < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+  (document.fonts ? document.fonts.load('900 100px "Big Shoulders Display"') : Promise.resolve()).then(drawDots, drawDots);
+  var rz; addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(drawDots, 150); });
+
+  /* ---------- Nav hide on scroll down ---------- */
+  var nav = document.getElementById('nav'), lastY = 0;
+  addEventListener('scroll', function () {
+    var y = scrollY;
+    nav.classList.toggle('scrolled', y > 40);
+    nav.classList.toggle('hide', y > lastY && y > 400);
+    lastY = y;
+  }, { passive: true });
+
+  /* ---------- Statement word-by-word light-up ---------- */
+  var st = document.getElementById('statement');
+  st.innerHTML = st.textContent.split(' ').map(function (w) { return '<span class="w">' + w + '</span>'; }).join(' ');
+  var words = st.querySelectorAll('.w');
+  function lightWords() {
+    var r = st.getBoundingClientRect(), vh = innerHeight;
+    var p = (vh * 0.85 - r.top) / (r.height + vh * 0.35);
+    var n = Math.round(Math.max(0, Math.min(1, p)) * words.length);
+    for (var i = 0; i < words.length; i++) words[i].classList.toggle('lit', i < n);
+  }
+  if (reduce) words.forEach(function (w) { w.classList.add('lit'); });
+
+  /* ---------- Pinned horizontal work track (desktop) ---------- */
+  var pin = document.getElementById('workPin'), sticky = document.getElementById('workSticky'), track = document.getElementById('track');
+  var cards = track.children, cur = document.getElementById('cur');
+  var desktop = matchMedia('(min-width: 900px)');
+  function sizePin() {
+    if (!desktop.matches || reduce) { pin.style.height = ''; sticky.style.position = ''; track.style.transform = ''; return; }
+    var dist = Math.max(0, track.scrollWidth - innerWidth);
+    sticky.style.position = 'sticky'; sticky.style.top = '0px';
+    pin.style.height = (sticky.offsetHeight + dist) + 'px';
+    pin.dataset.dist = dist;
+  }
+  function moveTrack() {
+    var idx = 0;
+    if (desktop.matches && !reduce) {
+      var dist = +pin.dataset.dist || 0, top = pin.getBoundingClientRect().top;
+      var x = Math.max(0, Math.min(dist, -top));
+      track.style.transform = 'translate3d(' + (-x) + 'px,0,0)';
+      idx = dist ? Math.round((x / dist) * (cards.length - 1)) : 0;
+    } else {
+      idx = Math.round(track.scrollLeft / (cards[0].offsetWidth + 25));
+    }
+    cur.textContent = String(Math.min(cards.length, idx + 1)).padStart(2, '0');
+  }
+  track.addEventListener('scroll', moveTrack, { passive: true });
+
+  /* ---------- Reveal ---------- */
+  if ('IntersectionObserver' in window && !reduce) {
+    doc.classList.add('js');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('pending'); io.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.rv').forEach(function (el) {
+      if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('pending'); io.observe(el); }
+    });
+    setTimeout(function () { document.querySelectorAll('.rv.pending').forEach(function (el) { el.classList.remove('pending'); }); }, 5000);
+  }
+
+  /* ---------- Testimonial slider ---------- */
+  var slides = document.querySelectorAll('.slide'), bars = document.querySelectorAll('.bar'), si = 0, timer;
+  var ctl = document.getElementById('sliderCtl'), qp = document.getElementById('qPause'), qPaused = false;
+  function show(i) {
+    si = i;
+    slides.forEach(function (s, k) { s.classList.toggle('on', k === i); });
+    bars.forEach(function (b, k) { b.classList.remove('on'); void b.offsetWidth; b.classList.toggle('on', k === i); });
+  }
+  bars.forEach(function (b, k) { b.addEventListener('click', function () { show(k); }); });
+  bars.forEach(function (b) { b.querySelector('i').addEventListener('animationend', function () { if (b.classList.contains('on')) show((si + 1) % slides.length); }); });
+  qp.addEventListener('click', function () {
+    qPaused = !qPaused; ctl.classList.toggle('paused', qPaused);
+    qp.setAttribute('aria-pressed', qPaused); qp.querySelector('span').textContent = qPaused ? 'Play' : 'Pause';
+  });
+
+  /* ---------- Marquee ---------- */
+  var mq = document.getElementById('marquee'), mt = document.getElementById('mqTrack'), mp = document.getElementById('mqPause');
+  mt.innerHTML += mt.innerHTML; // duplicate for seamless loop
+  var items = mt.querySelectorAll('.mq-item');
+  mp.addEventListener('click', function () {
+    var p = mq.classList.toggle('paused');
+    mp.setAttribute('aria-pressed', p); mp.querySelector('span').textContent = p ? 'Play' : 'Pause';
+  });
+  function centerItem() {
+    var mid = innerWidth / 2, best = null, bd = 1e9;
+    for (var i = 0; i < items.length; i++) {
+      var r = items[i].getBoundingClientRect(); var d = Math.abs(r.left + r.width / 2 - mid);
+      if (d < bd) { bd = d; best = items[i]; }
+    }
+    items.forEach(function (it) { it.classList.toggle('on', it === best); });
+  }
+
+  /* ---------- Main loop ---------- */
+  function onScroll() { lightWords(); moveTrack(); }
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', function () { sizePin(); onScroll(); });
+  addEventListener('load', function () { sizePin(); onScroll(); });
+  sizePin(); onScroll();
+  (function tick() { centerItem(); setTimeout(function () { requestAnimationFrame(tick); }, 120); })();
+})();
+</script>
+</body>
+</html>

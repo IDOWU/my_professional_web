@@ -1,0 +1,2 @@
+# Keep the locked release byte-for-byte identical (SHA256SUMS must match)
+release/** -text
